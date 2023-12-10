@@ -16,4 +16,10 @@ Program Output:
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/340e01a3-7d52-4469-aeec-134f2b95a52d)
 
+Installing angular
+step-1 
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/bd8bc24d-36f9-411a-96c9-87f31c6c2a8e)
+step -2
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/b1ec444a-a870-46f1-b2f3-6dc2d0cdf272)
+
 
