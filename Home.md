@@ -5,9 +5,11 @@ I have started Node.js. After installing Node.js used this code to check the ver
 Writing the first program in Node.js:
 Step-1
 Writing the program for Hello world in visual studio.
+
 Step-2
 Open terminal and using node filename.js to run the program.
-step-3
+
+Step-3
 Follow the http address to view the output.
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/ed6446f3-8681-443b-8dd2-d92da502e550)
 
