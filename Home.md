@@ -14,5 +14,6 @@ Step-3:Follow the http address to view the output.
 
 Program Output:
 
-![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/b4ac7e12-5dca-4120-b201-7f9bb044ba87)
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/340e01a3-7d52-4469-aeec-134f2b95a52d)
+
 
