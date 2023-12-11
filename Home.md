@@ -140,5 +140,17 @@ step-5:Creating a file tutorial.routes.js in routes folder and write the program
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/1d5e870e-95fe-4435-89cf-beee26c0cd20)
 
+Step-6:using Postman send 
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/43d5ba81-6ab6-42c9-a3c2-0eb6efc9947c)
+
+step-7
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/097a6a95-cd62-4dfb-988c-0d1181d75edf)
+
+step-8:
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/b8823468-e65d-4e89-bcfd-3ff19b15f6cd)
+
 Final Output:
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/6b969226-345a-41a0-ae84-b01d4de5c4f6)
