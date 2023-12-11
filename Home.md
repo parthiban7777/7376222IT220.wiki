@@ -2,6 +2,8 @@ Welcome to the 7376222IT220 wiki!
 I have started Node.js, Angular, express.js, mongodb and git. After installing Node.js used this code to check the version of Node.js and Node package Manager:
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/1264880e-df88-4864-ba48-de254248f34a)
 
+**Node.js**
+
 Writing the first program in Node.js:
 
 Step-1:Writing the program for Hello world in visual studio.
@@ -12,11 +14,14 @@ Step-3:Follow the http address to view the output.
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/ed6446f3-8681-443b-8dd2-d92da502e550)
 
-Program Output:
+**Program Output:**
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/340e01a3-7d52-4469-aeec-134f2b95a52d)
 
-Angular
+
+***
+
+**Angular**
 
 step-1:Create a folder name (2_angular) and install this command =>npm install -g @angular/cli
 
@@ -34,7 +39,11 @@ OUTPUT:
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/29bb6e2a-a1e3-44b8-a819-67bff1e708ee)
 
-Express.js
+
+***
+
+**Express.js**
+
 step-1=>Run this command (npm init) in expressjs file terminal
 
 =>Run this command (npm install express --save) in expressjs file terminal
@@ -55,7 +64,8 @@ output
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/7bf49850-fd05-4f61-9e47-f335dd380330)
 
-INSTALLATION OF GIT
+**INSTALLATION OF GIT**
+
 step-1 :Download and setup the git
  
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/62f9e7b8-9875-46ba-97af-45ec6b875549)
@@ -63,6 +73,21 @@ step-1 :Download and setup the git
 step-3 run git --version in command prompt to verify git is installed properly
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/2030ab68-e0bb-4e27-8afb-a4f4eea8b4e1)
+
+
+***
+
+**MongoDB:**
+
+Step-1: Installing MongoDB 
+ 
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/e30be085-9eb8-41bc-8c15-8a6dc2305b89)
+
+Step-2: Open MongoDB Compass
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/8e1e9003-69e7-4b70-92fc-e13967f208f9)
+
+
 
 
 
