@@ -18,8 +18,46 @@ Program Output:
 
 Installing angular
 step-1 
+
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/bd8bc24d-36f9-411a-96c9-87f31c6c2a8e)
+
 step -2
+
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/b1ec444a-a870-46f1-b2f3-6dc2d0cdf272)
+
+step-3
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/d78cd312-de02-4b38-9b06-a6cc3335a8c2)
+
+OUTPUT:
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/29bb6e2a-a1e3-44b8-a819-67bff1e708ee)
+
+Express.js
+step-1=>Run this command (npm init) in expressjs file terminal
+
+=>Run this command (npm install express --save) in expressjs file terminal
+
+=>provide port number using (http://localhost:3000/)
+
+=>Delete all (node_modules) in that file
+
+=>Create (index.js) file in expressjs folder and write this code
+
+step-2
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/9bddb425-65ea-4712-9b8f-ff059d5147ec)
+
+output
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/89eec5d3-0060-4d62-824c-024c42b6f70b)
+
+![Uploading image.png…]()
+
+INSTALLATION OF GIT
+step-1 :Download and setup the git
+ 
+
+
 
 
