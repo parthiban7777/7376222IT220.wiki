@@ -17,15 +17,16 @@ Program Output:
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/340e01a3-7d52-4469-aeec-134f2b95a52d)
 
 Angular
-step-1 
+
+step-1:Create a folder name (2_angular) and install this command =>npm install -g @angular/cli
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/bd8bc24d-36f9-411a-96c9-87f31c6c2a8e)
 
-step -2
+step -2 check ng version 
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/b1ec444a-a870-46f1-b2f3-6dc2d0cdf272)
 
-step-3
+step-3 Edit your name in the file and run ng serve to see the output
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/d78cd312-de02-4b38-9b06-a6cc3335a8c2)
 
