@@ -1,5 +1,5 @@
 Welcome to the 7376222IT220 wiki!
-I have started Node.js. After installing Node.js used this code to check the version of Node.js and Node package Manager:
+I have started Node.js, Angular, express.js, mongodb and git. After installing Node.js used this code to check the version of Node.js and Node package Manager:
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/1264880e-df88-4864-ba48-de254248f34a)
 
 Writing the first program in Node.js:
@@ -16,7 +16,7 @@ Program Output:
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/340e01a3-7d52-4469-aeec-134f2b95a52d)
 
-Installing angular
+Angular
 step-1 
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/bd8bc24d-36f9-411a-96c9-87f31c6c2a8e)
@@ -44,7 +44,7 @@ step-1=>Run this command (npm init) in expressjs file terminal
 
 =>Create (index.js) file in expressjs folder and write this code
 
-step-2
+step-2 write code for 'hello world' and use node fliename.js for the output
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/9bddb425-65ea-4712-9b8f-ff059d5147ec)
 
@@ -52,12 +52,16 @@ output
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/89eec5d3-0060-4d62-824c-024c42b6f70b)
 
-![Uploading image.png…]()
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/7bf49850-fd05-4f61-9e47-f335dd380330)
 
 INSTALLATION OF GIT
 step-1 :Download and setup the git
  
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/62f9e7b8-9875-46ba-97af-45ec6b875549)
 
+step-3 run git --version in command prompt to verify git is installed properly
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/2030ab68-e0bb-4e27-8afb-a4f4eea8b4e1)
 
 
 
