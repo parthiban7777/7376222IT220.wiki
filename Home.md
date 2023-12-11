@@ -87,7 +87,36 @@ Step-2: Open MongoDB Compass
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/8e1e9003-69e7-4b70-92fc-e13967f208f9)
 
+step-3: created database and collection in Mongodb
 
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/dc7d38d6-a9cf-4739-a7fd-dd603569e9e6)
 
+Step-4:Insert the fisrt data
 
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/de89deff-8f9a-4307-88e9-79e105ccd183)
 
+Step-5:Finding the first data created
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/162400b6-a458-4b2e-a9e4-3fba48bed80f)
+
+Postman
+
+Step-1: Download and steup Postman
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/b9169ace-0d4c-403d-8c1b-945e4d9021c5)
+
+#creating a folder "node" and create jason file and use npm install
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/71c758d1-703d-4cdd-9828-8c205ca9005a)
+
+1.created a server.js file 
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/7158fb59-3269-4981-bfa9-3d13affabed6)
+
+2.write the code in server.js file and execute it using node server.js
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/4a25e3da-68b8-4a27-a5b0-3acca679f566)
+
+#Final task:
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/6b969226-345a-41a0-ae84-b01d4de5c4f6)
