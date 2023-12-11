@@ -118,17 +118,27 @@ Step-1: Download and steup Postman
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/4a25e3da-68b8-4a27-a5b0-3acca679f566)
 
 #Final task:
-Step-1:creating a config, controllers, models and routes folders insde app folder
+Step-1:creating a config, controllers, models and routes folders insde app folder.
  
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/c1412ec8-0fba-477e-815b-013c6943cbba)
 
-step-2:Creating a db.config.js for connecting mongo with server
+step-2:Creating a db.config.js file inside config folder and writing program that connects mongo with server.
 
-![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/934577f2-bc89-4bfe-8dd4-fc6be2993c82)
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/029633cc-5e07-450d-9480-021ec377cf23)
 
-step-3:
+step-3:Creating a tutorial.controllers.js file in controllers folder and write program.
 
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/5f7e9919-a927-418e-b120-81a16adf867a)
 
+step-4:Creating two files index.js and tutorial.models.js in models folder and write the program. 
 
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/90969064-5d4c-42ed-9536-4f0473c30882)
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/17fc7ce1-f2d0-4989-8f8d-3d5aed233f1d)
+
+step-5:Creating a file tutorial.routes.js in routes folder and write the program.
+
+![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/1d5e870e-95fe-4435-89cf-beee26c0cd20)
+
+Final Output:
 ![image](https://github.com/parthiban7777/7376222IT220/assets/130379162/6b969226-345a-41a0-ae84-b01d4de5c4f6)
